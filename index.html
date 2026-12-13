@@ -43,7 +43,7 @@ header p{font-size:.85rem;color:var(--gold-light);letter-spacing:.05em}
 .saijo-item{background:var(--gray);border-radius:8px;padding:16px;margin-bottom:10px}
 .saijo-item:last-child{margin-bottom:0}
 .saijo-name{font-weight:700;font-size:1.05rem;color:var(--navy-dark);margin-bottom:6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.top-alert{margin-left:auto;font-size:1.05rem;font-weight:800;color:#c62828;background:#ffebee;border:2px solid #e53935;border-radius:8px;padding:4px 12px;line-height:1.4}
+.top-alert{margin-left:auto;font-size:1.05rem;font-weight:800;color:#c62828;background:#ffebee;border:2px solid #e53935;border-radius:8px;padding:4px 12px;line-height:1.4;white-space:pre-line}
 .saijo-badge{font-size:.7rem;padding:2px 8px;border-radius:10px;font-weight:600}
 .badge-crematory{background:var(--navy);color:var(--white)}
 .badge-hall{background:var(--gold);color:var(--white)}
@@ -279,7 +279,7 @@ const D=[
  halls:[{n:"第1葬祭場",s:100},{n:"第2葬祭場",s:50}],fee:{m:null,nm:null},hallNm:"cond",cremNm:"-",wait:null,waitFee:null,
  tel:"048-686-3499",fax:null,booking:"web",bookingUrl:"https://www.kasou-saijou-yoyaku.city.saitama.lg.jp/",hp:"https://www.city.saitama.lg.jp/008/020/002/p082209.html",departMin:null,
  note:"式場のみ（火葬は大宮聖苑）。葬祭場は故人か喪主が市民で利用可。法要は市民外も可。市外使用料は2倍。令和5年リニューアル。"},
-{id:5,name:"川口市めぐりの森",topAlert:"※市民外の利用は2日前に空いていれば利用可能",addr:"川口市大字新井宿430-1",op:"川口市（指定管理：川口斎苑サービス）",tp:"public",fac:["c"],mun:["川口市"],
+{id:5,name:"川口市めぐりの森",topAlert:"※市民外の利用は2日前に空いていれば利用可能\n※市民とは：故人または申請者（埋火葬許可証記載者）が川口市内に在住の方\n※予約システム：ログイン後「死亡者等又は、申請者の住民登録地は市内ですか？」は「はい」で進む（「いいえ」にすると市外扱いになる）",addr:"川口市大字新井宿430-1",op:"川口市（指定管理：川口斎苑サービス）",tp:"public",fac:["c"],mun:["川口市"],
  halls:[],fee:{m:30000,nm:100000},hallNm:"-",cremNm:"yes",wait:"大(48名)7室・小(20名)6室 計13室",waitFee:{m:0,nm:0},
  tel:"048-242-5414",fax:"048-242-5415",booking:"web",bookingUrl:"https://megurinomori.seagulloffice.com/kawaguchi",hp:"http://www.kawaguchishi-megurinomori.jp/",
  note:"火葬専用。火葬炉10基。※市民外は前々日17時以降に空きがあれば利用可（現実的に難しい）。休業日：1/1〜1/3・友引日。新井宿駅徒歩15分。"},
